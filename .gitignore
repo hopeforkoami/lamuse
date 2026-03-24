@@ -7,8 +7,6 @@ node_modules/
 backend/vendor/
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Build output
@@ -30,3 +28,4 @@ minio_data/
 # Fuse template archive
 fuse-angular_v19.0.0/
 fuse-angular_v19.0.0.zip
+config.bat

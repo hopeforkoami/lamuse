@@ -9,8 +9,8 @@ import { LayoutComponent } from 'app/layout/layout.component';
 /* eslint-disable @typescript-eslint/explicit-function-return-type */
 export const appRoutes: Route[] = [
 
-    // Redirect empty path to '/sign-in' if not authenticated, otherwise '/' will trigger redirection
-    {path: '', pathMatch : 'full', redirectTo: 'sign-in'},
+    // Redirect empty path to '/home'
+    {path: '', pathMatch : 'full', redirectTo: 'home'},
 
     // Redirect signed-in user to the dashboard
     {path: 'signed-in-redirect', pathMatch : 'full', redirectTo: 'admin'},
